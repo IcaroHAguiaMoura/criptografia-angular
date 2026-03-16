@@ -1,0 +1,26 @@
+<div class="container">
+
+  <h1>Criptografia</h1>
+
+  <input 
+    [(ngModel)]="senha" 
+    placeholder="Digite o texto..."
+    class="input-text"
+  />
+
+  <div class="buttons">
+    <button class="btn primary" (click)="criptografar()">
+      Criptografar
+    </button>
+
+    <button class="btn secondary" (click)="descriptografar()">
+      Descriptografar
+    </button>
+  </div>
+
+  <div class="resultado" *ngIf="resultado">
+    <h3>Resultado</h3>
+    <p>{{resultado}}</p>
+  </div>
+
+</div>
